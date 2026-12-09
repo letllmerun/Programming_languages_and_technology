@@ -1,0 +1,14 @@
+[
+    {
+        "student": "Алия",
+        "status": "present"
+    },
+    {
+        "student": "Дамир",
+        "status": "absent"
+    },
+    {
+        "student": "Алия",
+        "status": "absent"
+    }
+]
